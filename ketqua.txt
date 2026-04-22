@@ -1,0 +1,7 @@
+DANH SÁCH CHI TIÊU:
+mỳ tôm - 3500.0 VND
+bánh mỳ  - 15000.0 VND
+trà sữa - 35000.0 VND
+
+Tổng chi tiêu: 53500.00 VND
+Món đắt nhất: trà sữa - 35000.0 VND
