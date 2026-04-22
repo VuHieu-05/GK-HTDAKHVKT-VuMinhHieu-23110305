@@ -50,7 +50,7 @@ def choi_game():
 
             # Kiểm tra kỷ lục
             if ky_luc is None or luot < ky_luc:
-                print("🔥 Bạn đã lập kỷ lục mới!")
+                print("Bạn đã lập kỷ lục mới!")
                 luu_ky_luc(luot)
             return
 
